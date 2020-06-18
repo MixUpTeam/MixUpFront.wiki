@@ -1,4 +1,4 @@
-path to Back API: POST baseUrl/api/v1
+path to Back API: POST baseUrl/api/v1/playlists
 
 body structure:
 ```
