@@ -13,18 +13,20 @@ body structure:
 response structure 
 ```
 {
-   status: "ok",
-   id: id,
-   track_spotify_id: track_spotify_id_of_this_instance,
-   playlist_id: playlist_id,
-   created_at: created_at,
-   updated_at: updated_at,
-   up_votes: total_of_up_votes,
-   down_votes: total_of_down_votes,
-   user_already_voted_on_entry: a_boolean,
-   added_by: {
-     id: added_by_id,
-     username: username_of_added_by
-   }
+  "id": 1,
+  "track_spotify_id": "2PR4jVXzyjCky2PkONvipq",
+  "playlist_id": 68,
+  "is_played": false,
+  "is_playing": false,
+  "created_at": "2020-06-22T09:08:14.371Z",
+  "updated_at": "2020-06-22T09:08:14.371Z",
+  "status": "success",
+  "added_by": {
+    "id": 27,
+    "username": "High Level Assembly"
+  },
+  "score": 5,
+  "has_voted_up": true,
+  "has_voted_down": false
 }
 ```
