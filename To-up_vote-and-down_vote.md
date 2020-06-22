@@ -4,8 +4,10 @@ path "POST /api/v1/track_playlist/id/down_vote"
 
 body
 ```
-{
-  "voted_by_id": "current_user_id"
+{  
+  track_playlist: {
+    voted_by_id: current_user_id
+  }
 }
 ```
 
