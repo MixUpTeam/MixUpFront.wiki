@@ -20,10 +20,22 @@ response structure
    },
    entries: [
      {
-       first_instance
+       first_instance_in_queue
      },
      {
-       second_instance
+       second_instance_in_queue
+     },
+     ...
+   ],
+   current_track: {
+     current_{ current_track_playlist_instance}
+   },
+   history: [
+      {
+       first_instance_is_played
+     },
+     {
+       second_instance_is_played
      },
      ...
    ]
